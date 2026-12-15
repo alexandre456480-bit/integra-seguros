@@ -102,7 +102,7 @@
 .why-item::after{content:"";position:absolute;right:-26px;top:-26px;width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,#ffffffb8 0%,#ffffff00 70%);pointer-events:none}
 .why-item:hover{transform:translateY(-5px);box-shadow:0 24px 46px rgba(20,35,60,.08);border-color:#ccbba9}
 .why-item-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:20px}
-.why-kicker{display:inline-flex;align-items:center;justify-content:center;min-width:42px;height:42px;border-radius:999px;background:#fff;border:1px solid #eadfce;color:#8f5a35;font-size:12px;font-weight:700;letter-spacing:.16em;box-shadow:0 6px 14px rgba(20,35,60,.05)}
+
 .why-icon-stage{width:128px;height:108px;flex:none;border-radius:24px;background:linear-gradient(180deg,#fffdfa,#efe4d8);display:grid;place-items:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 8px 16px rgba(20,35,60,.05);border:1px solid #e7dbcd}
 .why-icon-3d{width:100%;height:100%;object-fit:contain;display:block}
 .why-item h3{font-size:clamp(26px,2.2vw,34px);letter-spacing:-.035em;margin-bottom:12px;max-width:270px}
@@ -112,7 +112,7 @@
 
 
 /* V8 — ícones vetoriais com profundidade e leitura imediata */
-.why-item-top{flex-direction:row-reverse;align-items:flex-start;margin-bottom:16px;min-height:128px}.why-icon-stage{width:128px;height:128px;border:0;border-radius:0;background:none;box-shadow:none;display:block}.why-icon-3d{display:block;width:100%;height:100%;overflow:visible;transition:transform .3s ease}.why-item:hover .why-icon-3d{transform:translateY(-3px)}.why-kicker{min-width:0;height:auto;border:0;border-radius:0;background:none;box-shadow:none;padding:5px 0;color:#865027}.why-item::after{display:none}@media(max-width:620px){.why-item-top{min-height:112px;margin-bottom:12px}.why-icon-stage{width:112px;height:112px}}
+.why-item-top{flex-direction:row;align-items:flex-start;margin-bottom:16px;min-height:128px}.why-icon-stage{width:128px;height:128px;border:0;border-radius:0;background:none;box-shadow:none;display:block}.why-icon-3d{display:block;width:100%;height:100%;overflow:visible;transition:transform .3s ease}.why-item:hover .why-icon-3d{transform:translateY(-3px)}.why-item::after{display:none}@media(max-width:620px){.why-item-top{min-height:112px;margin-bottom:12px}.why-icon-stage{width:112px;height:112px}}
 </style>
 </head>
 <body>
@@ -189,7 +189,6 @@
 <div class="why-grid">
 <article class="why-item reveal">
 <div class="why-item-top">
-<span class="why-kicker">01</span>
 <div aria-hidden="true" class="why-icon-stage">
 <svg class="why-icon-3d" viewBox="0 0 128 128" fill="none" aria-hidden="true" focusable="false"><defs><linearGradient id="why-chat-navy" x1="20" y1="20" x2="98" y2="100" gradientUnits="userSpaceOnUse"><stop stop-color="#435d7d"/><stop offset=".5" stop-color="#243a58"/><stop offset="1" stop-color="#14233c"/></linearGradient><linearGradient id="why-chat-copper" x1="46" y1="46" x2="110" y2="112" gradientUnits="userSpaceOnUse"><stop stop-color="#f0c39d"/><stop offset=".5" stop-color="#c87942"/><stop offset="1" stop-color="#a65c31"/></linearGradient></defs><ellipse cx="64" cy="114" rx="45" ry="6" fill="#14233c" opacity=".09"/><path d="M18 21H76Q88 21 88 33V65Q88 77 76 77H43L23 89V77H18Q10 77 10 65V33Q10 21 18 21Z" fill="#102039" transform="translate(0 6)"/><path d="M18 21H76Q88 21 88 33V65Q88 77 76 77H43L23 89V77H18Q10 77 10 65V33Q10 21 18 21Z" fill="url(#why-chat-navy)" stroke="#344d6c" stroke-width="1.5"/><path d="M19 25H73Q83 25 84 35" stroke="#8b9db2" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/><path d="M26 42H66M26 54H54" stroke="#f6f2ec" stroke-width="6" stroke-linecap="round"/><path d="M57 54H105Q116 54 116 65V90Q116 101 105 101H101V113L81 101H57Q46 101 46 90V65Q46 54 57 54Z" fill="#884824" transform="translate(0 4)"/><path d="M57 54H105Q116 54 116 65V90Q116 101 105 101H101V113L81 101H57Q46 101 46 90V65Q46 54 57 54Z" fill="url(#why-chat-copper)" stroke="#b77345" stroke-width="1.5"/><path d="M58 58H103Q112 58 112 67" stroke="#ffe2c3" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/><g fill="#fffaf2"><circle cx="66" cy="77" r="4"/><circle cx="81" cy="77" r="4"/><circle cx="96" cy="77" r="4"/></g></svg>
 </img></div>
@@ -199,7 +198,6 @@
 </article>
 <article class="why-item reveal">
 <div class="why-item-top">
-<span class="why-kicker">02</span>
 <div aria-hidden="true" class="why-icon-stage">
 <svg class="why-icon-3d" viewBox="0 0 128 128" fill="none" aria-hidden="true" focusable="false"><defs><linearGradient id="why-doc-navy" x1="25" y1="12" x2="84" y2="104" gradientUnits="userSpaceOnUse"><stop stop-color="#48617f"/><stop offset=".5" stop-color="#283e5b"/><stop offset="1" stop-color="#14233c"/></linearGradient><linearGradient id="why-doc-copper" x1="61" y1="49" x2="116" y2="110" gradientUnits="userSpaceOnUse"><stop stop-color="#f6cba3"/><stop offset=".5" stop-color="#c87942"/><stop offset="1" stop-color="#99512a"/></linearGradient></defs><ellipse cx="64" cy="114" rx="44" ry="6" fill="#14233c" opacity=".09"/><rect x="20" y="14" width="67" height="91" rx="9" fill="#0f1c30" transform="translate(0 5)"/><rect x="20" y="14" width="67" height="91" rx="9" fill="url(#why-doc-navy)" stroke="#374f6d" stroke-width="1.5"/><path d="M30 19H76Q82 19 82 26" stroke="#91a3b6" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/><path d="M35 34H68M35 47H64M35 60H53M35 73H45" stroke="#f5f2ec" stroke-width="5" stroke-linecap="round"/><path d="M91 86L109 104" stroke="#834621" stroke-width="16" stroke-linecap="round" transform="translate(0 3)"/><circle cx="76" cy="71" r="25" fill="#a35c30" transform="translate(0 4)"/><path d="M91 86L109 104" stroke="url(#why-doc-copper)" stroke-width="14" stroke-linecap="round"/><circle cx="76" cy="71" r="25" fill="url(#why-doc-copper)" stroke="#b77345" stroke-width="1.5"/><circle cx="76" cy="71" r="16.5" fill="#fcf8ef" stroke="#fff" stroke-width="2"/><path d="M68 71L74 77L85 65" stroke="#283e5b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M57 64Q63 51 77 51" stroke="#ffe6cc" stroke-width="2" stroke-linecap="round"/></svg>
 </div>
@@ -209,7 +207,6 @@
 </article>
 <article class="why-item reveal">
 <div class="why-item-top">
-<span class="why-kicker">03</span>
 <div aria-hidden="true" class="why-icon-stage">
 <svg class="why-icon-3d" viewBox="0 0 128 128" fill="none" aria-hidden="true" focusable="false"><defs><linearGradient id="why-head-navy" x1="25" y1="18" x2="102" y2="90" gradientUnits="userSpaceOnUse"><stop stop-color="#526c89"/><stop offset=".46" stop-color="#2e4665"/><stop offset="1" stop-color="#14233c"/></linearGradient><linearGradient id="why-head-copper" x1="20" y1="56" x2="108" y2="98" gradientUnits="userSpaceOnUse"><stop stop-color="#f3c29b"/><stop offset=".45" stop-color="#d18b53"/><stop offset="1" stop-color="#a75f32"/></linearGradient></defs><ellipse cx="64" cy="114" rx="43" ry="6" fill="#14233c" opacity=".09"/><path d="M23 72V59A41 41 0 0 1 105 59V73" stroke="#101f34" stroke-width="15" stroke-linecap="round" transform="translate(0 4)"/><path d="M23 72V59A41 41 0 0 1 105 59V73" stroke="url(#why-head-navy)" stroke-width="15" stroke-linecap="round"/><path d="M24 55A40 40 0 0 1 64 18" stroke="#9eafc1" stroke-opacity=".7" stroke-width="2.5" stroke-linecap="round"/><path d="M101 86V93Q101 105 87 105H70" stroke="#172b45" stroke-width="8" stroke-linecap="round"/><rect x="16" y="58" width="27" height="38" rx="12" fill="#854823" transform="translate(0 4)"/><rect x="85" y="58" width="27" height="38" rx="12" fill="#854823" transform="translate(0 4)"/><rect x="16" y="58" width="27" height="38" rx="12" fill="url(#why-head-copper)" stroke="#b77345" stroke-width="1.5"/><rect x="85" y="58" width="27" height="38" rx="12" fill="url(#why-head-copper)" stroke="#b77345" stroke-width="1.5"/><rect x="32" y="64" width="11" height="26" rx="5" fill="#243a58"/><rect x="85" y="64" width="11" height="26" rx="5" fill="#243a58"/><path d="M22 70V82M106 70V82" stroke="#ffe4c9" stroke-width="2" stroke-linecap="round" opacity=".75"/><rect x="57" y="99" width="23" height="12" rx="6" fill="url(#why-head-copper)" stroke="#a45c30" stroke-width="1.5"/></svg>
 </div>
