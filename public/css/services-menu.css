@@ -1,0 +1,143 @@
+header nav .services-menu {
+  position: relative;
+  border: 0;
+  font-size: inherit;
+}
+
+.services-menu > summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0;
+  font-weight: 550;
+  cursor: pointer;
+  list-style: none;
+}
+
+.services-menu > summary::-webkit-details-marker { display: none; }
+.services-menu > summary::after {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+.services-menu[open] > summary::after { transform: translateY(2px) rotate(225deg); }
+
+.services-menu-list {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  width: min(292px, calc(100vw - 48px));
+  max-height: calc(100vh - 100px);
+  max-height: calc(100dvh - 100px);
+  overflow-y: auto;
+  margin: 0;
+  padding: 6px;
+  border: 1px solid #dcd6ca;
+  border-top: 2px solid #b77b58;
+  background: #fcfaf6;
+  color: #14233c;
+  box-shadow: 0 12px 32px #14233c2b;
+  list-style: none;
+}
+
+header nav .services-menu-list a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 11px;
+  font-size: .92rem;
+  line-height: 1.3;
+  white-space: normal;
+  text-decoration: none;
+}
+header nav .services-menu-list a::after { display: none; }
+header nav .services-menu-list a:hover,
+header nav .services-menu-list a[aria-current="page"] { background: #f2eae0; }
+header nav .services-menu-list a:focus-visible { outline-offset: -3px; }
+.services-menu-overview { border-top: 1px solid #dcd6ca; }
+
+header .header-inner nav .nav-contact {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px clamp(10px, 1.5vw, 20px);
+  background: #e4ac83;
+  color: #14233c;
+  font-size: .86rem;
+  font-weight: 650;
+  line-height: 1.15;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background-color .2s;
+}
+header .header-inner nav .nav-contact:hover { background: #f3c4a4; text-decoration: none; }
+header .header-inner nav .nav-contact::after { display: none; }
+
+.mobile-nav-toggle { display: none; }
+
+@media (max-width: 700px) {
+  header[data-mobile-menu] .mobile-nav-toggle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    color: inherit;
+    cursor: pointer;
+  }
+  .mobile-nav-toggle span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    border-radius: 2px;
+    background: currentColor;
+  }
+  .mobile-nav-toggle[aria-expanded="true"] span:first-child { transform: translateY(7px) rotate(45deg); }
+  .mobile-nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .mobile-nav-toggle[aria-expanded="true"] span:last-child { transform: translateY(-7px) rotate(-45deg); }
+
+  header[data-mobile-menu] .header-inner #nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    inset-inline: 0;
+    max-height: calc(100dvh - 80px);
+    overflow-y: auto;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    padding: 10px clamp(20px, 6vw, 38px) 20px;
+    border-top: 1px solid #dcd6ca;
+    background: #fcfaf6;
+    color: #14233c;
+    box-shadow: 0 12px 24px #14233c25;
+  }
+  header[data-mobile-menu="open"] .header-inner #nav { display: flex; }
+  header[data-mobile-menu] #nav > a:not(.nav-contact) { border-bottom: 1px solid #dcd6ca; }
+  header[data-mobile-menu] #nav > a::after { display: none; }
+  header[data-mobile-menu] #nav .services-menu > summary { justify-content: space-between; padding-right: 6px; }
+  header[data-mobile-menu] #nav .services-menu-list {
+    position: static;
+    width: 100%;
+    max-height: none;
+    padding: 4px;
+    border: 0;
+    border-left: 2px solid #b77b58;
+    box-shadow: none;
+  }
+  header[data-mobile-menu] #nav .nav-contact { margin-top: 8px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  header .header-inner nav .nav-contact { transition: none; }
+}
