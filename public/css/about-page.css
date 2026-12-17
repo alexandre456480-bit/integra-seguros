@@ -34,12 +34,13 @@
 .about-section h2 em { font-weight: 400; color: var(--about-copper); }
 .about-section-heading h2 { max-width: 13ch; }
 .about-split, .about-founder-grid { display: grid; align-items: start; gap: clamp(24px,6vw,88px); grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr); }
-.about-prose, .about-section > div > p:not(.eyebrow):not(.founder-role):not(.founder-intro):not(.about-method-lead), .about-bio dd { color: var(--slate); }
+.about-prose, .about-sand .about-split > div > p:not(.eyebrow), .about-bio dd { color: var(--slate); }
 .about-section > :is(h2,div) > p:not(.eyebrow), .about-prose > p + p { margin-top: 14px; }
 .about-prose > p { max-width: 66ch; }
 .about-audiences { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 18px; padding: 0; margin: 24px 0 0; list-style: none; }
-.about-audiences li { border-top: 1px solid var(--line); padding: 12px 0; min-width: 0; font-size: .92rem; font-weight: 650; color: var(--navy); }
-.about-audiences a { text-decoration: none; display: flex; gap: 8px; justify-content: space-between; align-items: center; min-height: 28px; }
+.about-audiences li { border-top: 1px solid var(--line); padding: 6px 0; min-width: 0; font-size: .92rem; font-weight: 650; color: var(--navy); }
+.about-audiences li:not(:has(a)) { display: flex; align-items: center; min-height: 57px; }
+.about-audiences a { text-decoration: none; display: flex; gap: 8px; justify-content: space-between; align-items: center; min-height: 44px; }
 .about-audiences a span { color: var(--about-copper); }
 .about-audiences a:hover { text-decoration: underline; }
 .about-principles { padding-top: 0; }
