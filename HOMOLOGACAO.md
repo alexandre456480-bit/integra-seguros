@@ -1,0 +1,7 @@
+# Homologação das páginas institucionais
+
+- Confirmar com a Íntegra telefone, horário e atendimento presencial. O endereço comercial exibido segue o cadastro já usado na Home e em Quem Somos e consta no site institucional. Confirmar e-mail antes de inserir.
+- Validar identificação formal do controlador, CNPJ, canal de privacidade, bases legais, compartilhamentos, retenção, medidas de segurança, transferências e fluxos internos. Registrar data e versão das políticas após aprovação. SITE 3, SITE 4 e SITE 5 são citados no briefing, mas não acompanharam o material recebido.
+- O código estático auditado não contém tags de analytics ou marketing. O mapa do Google é carregado por ação explícita na Home e em Contato. A chave local `integra-privacy` guarda apenas a versão e a escolha sobre o mapa. Revisar novamente os cabeçalhos, scripts, cookies e tecnologias externas no ambiente de publicação.
+- Manter `noindex,nofollow` na homologação. Após aprovação, revisar os links jurídicos no rodapé global, declarar URLs canônicas e Open Graph definitivas, preparar o sitemap e liberar indexação no ambiente correto. As páginas legais já estão ligadas nos pontos contextuais de homologação.
+- A integração futura com API/CRM deve substituir o encaminhamento em `public/js/contact-page.js`, mantendo validação também no servidor e formalizando a finalidade e retenção. Os dados do formulário ficam no navegador durante o preenchimento. E-mail e telefone não integram a prévia: o retorno começa no próprio WhatsApp.
