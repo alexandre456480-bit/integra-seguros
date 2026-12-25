@@ -95,6 +95,36 @@ header .header-inner nav .nav-contact::after { display: none; }
 .mobile-instagram { display: none; }
 .mobile-header-actions { display: none; }
 
+.institutional-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  width: min(100%, 1320px);
+  margin: 10px auto 0;
+  padding-inline: clamp(20px, 6vw, 84px);
+}
+.institutional-links a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (min-width: 701px) and (max-width: 950px) {
+  header .header-inner #nav { gap: 12px; }
+}
+.map-opt-in {
+  padding: clamp(16px, 3vw, 30px);
+  background: #f5f2ec;
+  color: #14233c;
+  border: 1px solid #dcd6ca;
+}
+.map-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: 12px; }
+.map-actions button {
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid #887f72;
+  background: #fcfaf6;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.map-content iframe { display: block; border: 0; width: 100%; min-height: 280px; margin-top: 14px; }
+
 @media (max-width: 700px) {
   header[data-mobile-menu] .mobile-header-actions {
     display: flex;
